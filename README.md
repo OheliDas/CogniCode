@@ -2,7 +2,7 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" alt="Status" />
-  <img src="https://img.shields.io/badge/Version-2.1-blue?style=for-the-badge" alt="Version" />
+  <img src="https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge" alt="Version" />
   <img src="https://img.shields.io/badge/License-MIT-purple?style=for-the-badge" alt="License" />
 </div>
 
@@ -44,7 +44,7 @@ Engineering teams inherit massive codebases with zero documentation, make "safe"
 ### 3. Blast Radius Dependency Graph
 <img src="./assets/images/blast-radius.png" width="100%" alt="Dependency Graph" />
 
-### 4. Traffic Simulator & GitOps Sandbox
+### 4. GitOps Sandbox
 <img src="./assets/images/sandbox.png" width="100%" alt="Sandbox" />
 
 ### 5. Bidirectional Sync
