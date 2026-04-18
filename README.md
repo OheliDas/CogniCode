@@ -10,7 +10,7 @@
 
 ---
 
-## Problem Statement
+## Problem Statement 
 
 Engineering teams inherit massive codebases with zero documentation, make "safe" changes that cascade into outages, and lose institutional knowledge every time someone leaves. CogniCode addresses this by combining real-time AST analysis, LLM-powered reasoning (Llama 3.3 70B), vector-embedded institutional knowledge (ChromaDB), and ephemeral GitOps sandboxing into a single developer dashboard.
 
